@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Abdelwaness | Skills</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <style>
+    /* ------------------------------ Skills Section ------------------------------ */
+    .skills-section {
+        padding: 120px 0; /* مسافة كبيرة عن باقي Sections */
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: #0f131a; /* optional background */
+    }
+
+    .skills-section h2 {
+        margin-bottom: 50px;
+        font-size: 2rem;
+        color: #0d6efd;
+    }
+
+    .skills-cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px; /* مسافة بين الكروت */
+        max-width: 1200px;
+        width: 100%;
+    }
+
+    .skill-card {
+        background-color: #161b22;
+        border: 1px solid #30363d;
+        border-radius: 12px;
+        padding: 25px 15px;
+        text-align: center;
+        width: 220px; /* ثابتة لعروض متساوية */
+        transition: transform 0.6s ease, box-shadow 0.3s, background 0.5s;
+    }
+
+    .skill-card img {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 12px;
+        filter: brightness(0) invert(1);
+        transition: transform 0.3s, filter 0.3s;
+    }
+
+    .skill-card h5 {
+        color: #0d6efd;
+        margin-bottom: 8px;
+        font-size: 1.2rem;
+    }
+
+    .skill-card p {
+        font-size: 0.95rem;
+        color: #c9d1d9;
+    }
+
+    .skill-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        background: linear-gradient(135deg, #0d6efd, #3ddfd5);
+    }
+
+    .skill-card:hover img {
+        filter: brightness(0) invert(0.4) sepia(1) saturate(10000%) hue-rotate(200deg);
+        transform: scale(1.2) rotate(-5deg);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Ahmed<span class="text-primary"> Abdelwaness</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Skills Section -->
+  <section class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-cards">
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/html5.svg" alt="HTML5">
+        <h5>HTML5</h5>
+        <p>Creating semantic, responsive web pages.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/css3.svg" alt="CSS3">
+        <h5>CSS3</h5>
+        <p>Styling websites with modern CSS techniques.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/javascript.svg" alt="JavaScript">
+        <h5>JavaScript</h5>
+        <p>Dynamic interactions for web apps.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/typescript.svg" alt="TypeScript">
+        <h5>TypeScript</h5>
+        <p>Adding types to JavaScript for scalable code.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/python.svg" alt="Python">
+        <h5>Python</h5>
+        <p>Programming and scripting for automation.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://nodejs.org/static/images/logo.svg" alt="Node.js">
+        <h5>Node.js</h5>
+        <p>Server-side JavaScript for backend applications.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/react.svg" alt="React">
+        <h5>React</h5>
+        <p>Building dynamic component-based apps.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/git.svg" alt="Git">
+        <h5>Git</h5>
+        <p>Version control for managing code effectively.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="GitHub">
+        <h5>GitHub</h5>
+        <p>Hosting repositories and collaborating on projects.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bootstrap.svg" alt="Bootstrap">
+        <h5>Bootstrap</h5>
+        <p>Designing responsive and visually appealing websites.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" alt="Cybersecurity" style="width:60px;height:60px;">
+        <h5>Cybersecurity</h5>
+        <p>Understanding IT security principles and best practices.</p>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/cisco.svg" alt="Networking">
+        <h5>Networking</h5>
+        <p>Knowledge in telecommunications and network protocols.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Ahmed Abdelwaness. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="https://github.com/ahmed-abdelwaness" target="_blank"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/ahmed-abdelwaness-1a226733b/" target="_blank"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:wnessahmed@gmail.com" target="_blank"><i class="bi bi-envelope"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
